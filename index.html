@@ -16,9 +16,13 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="images/mixed.webp">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<div class="progress" aria-hidden="true"><i id="progressBar"></i></div>
+<div class="petals" id="petals" aria-hidden="true"></div>
+<a class="skip" href="#products">Skip to bouquets</a>
 <header class="top">
   <a class="brand" href="#top" aria-label="KnotByHer home">
     <span class="mark" aria-hidden="true">✿</span>
@@ -46,20 +50,20 @@
       </div>
       <p class="note">Orders via DM &nbsp;·&nbsp; <a href="https://www.instagram.com/knotbyher" target="_blank" rel="noopener">@knotbyher</a></p>
     </div>
-    <div class="hero-art" aria-hidden="true">
-      <div class="bouquet" id="bouquet"></div>
-      <div class="yarn yarn-a"></div><div class="yarn yarn-b"></div>
-    </div>
+    <figure class="hero-art reveal">
+      <img class="hero-img" src="images/mixed.webp" srcset="images/mixed-sm.webp 560w, images/mixed.webp 900w" sizes="(max-width:820px) 92vw, 520px" width="900" height="1125" alt="Handmade crochet flower bouquet in lavender, purple, pink and white" fetchpriority="high">
+      <figcaption class="hero-badge">✿ Handmade crochet · never wilts</figcaption>
+    </figure>
   </section>
 
-  <section class="strip" aria-label="Highlights">
+  <section class="strip reveal" aria-label="Highlights">
     <div><strong>100% handmade</strong><span>Every petal crocheted by hand</span></div>
     <div><strong>Never wilts</strong><span>Keeps its colour, season after season</span></div>
     <div><strong>Made to order</strong><span>Colours picked for your person</span></div>
   </section>
 
   <!-- PRODUCTS -->
-  <section id="products" class="section">
+  <section id="products" class="section reveal">
     <p class="eyebrow">Products</p>
     <h2>Bouquets &amp; blooms</h2>
     <p class="sub">Pick a style, then DM <a href="https://www.instagram.com/knotbyher" target="_blank" rel="noopener">@knotbyher</a> for price and availability.</p>
@@ -67,7 +71,7 @@
   </section>
 
   <!-- GALLERY -->
-  <section id="gallery" class="section alt">
+  <section id="gallery" class="section alt reveal">
     <p class="eyebrow">Gallery</p>
     <h2>Colours we love</h2>
     <p class="sub">Lavender, purple, pink and white — tap a colour to preview the bouquet.</p>
@@ -79,7 +83,7 @@
       <button class="sw" data-theme="mix" role="tab" aria-selected="false"><i style="--c:linear-gradient(135deg,#b79ced,#f2a7c3,#fff)"></i>Mixed</button>
     </div>
     <div class="gallery-card">
-      <div class="bouquet small" id="galleryBouquet" aria-hidden="true"></div>
+      <img class="gallery-img" id="galleryImg" src="images/lavender.webp" srcset="images/lavender-sm.webp 560w, images/lavender.webp 900w" sizes="(max-width:820px) 86vw, 380px" width="900" height="1125" alt="Lavender handmade crochet flower bouquet" loading="lazy">
       <div>
         <h3 id="galleryTitle">Lavender bouquet</h3>
         <p id="galleryText">Soft lavender tones, calm and dreamy — a gentle gift for someone you think of often.</p>
@@ -89,7 +93,7 @@
   </section>
 
   <!-- CUSTOM -->
-  <section id="custom" class="section">
+  <section id="custom" class="section reveal">
     <p class="eyebrow">Custom order</p>
     <h2>Made for your person</h2>
     <div class="grid three">
@@ -118,7 +122,7 @@
   </section>
 
   <!-- HOW -->
-  <section id="order" class="section alt">
+  <section id="order" class="section alt reveal">
     <p class="eyebrow">How to order</p>
     <h2>Three simple steps</h2>
     <ol class="steps">
@@ -130,13 +134,13 @@
   </section>
 
   <!-- FAQ -->
-  <section id="faq" class="section">
+  <section id="faq" class="section reveal">
     <p class="eyebrow">FAQ</p>
     <h2>Questions</h2>
     <div class="faq" id="faqList"></div>
   </section>
 
-  <section class="closing">
+  <section class="closing reveal">
     <p class="eyebrow">KnotByHer</p>
     <h2>Flowers that stay,<br>for feelings that do too.</h2>
     <a class="btn btn-light" href="https://www.instagram.com/knotbyher" target="_blank" rel="noopener">DM @knotbyher to order</a>
@@ -147,6 +151,6 @@
   <span>✿ KnotByHer — little handmade magic</span>
   <a href="https://www.instagram.com/knotbyher" target="_blank" rel="noopener">Instagram · @knotbyher</a>
 </footer>
-<script src="script.js"></script>
+<script src="script.js" defer></script>
 </body>
 </html>
