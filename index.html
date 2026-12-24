@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>KnotByHer — Handmade Crochet Flowers</title>
+<meta name="description" content="KnotByHer — little handmade magic. Handmade crochet flower bouquets in lavender, purple, pink and white. Order via Instagram DM @knotbyher.">
+<meta name="theme-color" content="#7c5cbf">
+<link rel="canonical" href="https://sauravhhh.com/KnotByHer/">
+<meta property="og:title" content="KnotByHer — Handmade Crochet Flowers">
+<meta property="og:description" content="Little handmade magic. Crochet bouquets that never wilt. Order via DM @knotbyher.">
+<meta property="og:type" content="website">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon.svg">
+<link rel="manifest" href="manifest.json">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#top" aria-label="KnotByHer home">
+    <span class="mark" aria-hidden="true">✿</span>
+    <span>KnotByHer</span>
+  </a>
+  <nav aria-label="Sections">
+    <a href="#products">Products</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#custom">Custom</a>
+    <a href="#faq">FAQ</a>
+  </nav>
+  <a class="btn btn-small" href="https://www.instagram.com/knotbyher" target="_blank" rel="noopener">DM to order</a>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-copy">
+      <p class="eyebrow">Handmade crochet flowers</p>
+      <h1>Little handmade<br><em>magic.</em></h1>
+      <p class="lead">Crochet flower bouquets in lavender, purple, pink and white — made by hand, made to last. Flowers that never wilt, for gifts that stay.</p>
+      <div class="cta">
+        <a class="btn" href="https://www.instagram.com/knotbyher" target="_blank" rel="noopener">Order on Instagram</a>
+        <a class="btn btn-ghost" href="#products">See bouquets</a>
+      </div>
+      <p class="note">Orders via DM &nbsp;·&nbsp; <a href="https://www.instagram.com/knotbyher" target="_blank" rel="noopener">@knotbyher</a></p>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <div class="bouquet" id="bouquet"></div>
+      <div class="yarn yarn-a"></div><div class="yarn yarn-b"></div>
+    </div>
+  </section>
+
+  <section class="strip" aria-label="Highlights">
+    <div><strong>100% handmade</strong><span>Every petal crocheted by hand</span></div>
+    <div><strong>Never wilts</strong><span>Keeps its colour, season after season</span></div>
+    <div><strong>Made to order</strong><span>Colours picked for your person</span></div>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section id="products" class="section">
+    <p class="eyebrow">Products</p>
+    <h2>Bouquets &amp; blooms</h2>
+    <p class="sub">Pick a style, then DM <a href="https://www.instagram.com/knotbyher" target="_blank" rel="noopener">@knotbyher</a> for price and availability.</p>
+    <div class="grid" id="productGrid"></div>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="gallery" class="section alt">
+    <p class="eyebrow">Gallery</p>
+    <h2>Colours we love</h2>
+    <p class="sub">Lavender, purple, pink and white — tap a colour to preview the bouquet.</p>
+    <div class="swatches" role="tablist" aria-label="Bouquet colour preview">
+      <button class="sw active" data-theme="lavender" role="tab" aria-selected="true"><i style="--c:#b79ced"></i>Lavender</button>
+      <button class="sw" data-theme="purple" role="tab" aria-selected="false"><i style="--c:#7c5cbf"></i>Purple</button>
+      <button class="sw" data-theme="pink" role="tab" aria-selected="false"><i style="--c:#f2a7c3"></i>Pink</button>
+      <button class="sw" data-theme="white" role="tab" aria-selected="false"><i style="--c:#fff"></i>White</button>
+      <button class="sw" data-theme="mix" role="tab" aria-selected="false"><i style="--c:linear-gradient(135deg,#b79ced,#f2a7c3,#fff)"></i>Mixed</button>
+    </div>
+    <div class="gallery-card">
+      <div class="bouquet small" id="galleryBouquet" aria-hidden="true"></div>
+      <div>
+        <h3 id="galleryTitle">Lavender bouquet</h3>
+        <p id="galleryText">Soft lavender tones, calm and dreamy — a gentle gift for someone you think of often.</p>
+        <a class="btn" id="galleryCta" href="https://www.instagram.com/knotbyher" target="_blank" rel="noopener">Ask for this on DM</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CUSTOM -->
+  <section id="custom" class="section">
+    <p class="eyebrow">Custom order</p>
+    <h2>Made for your person</h2>
+    <div class="grid three">
+      <article class="card"><span class="num">1</span><h3>Choose colours</h3><p>Lavender, purple, pink, white — or a mix of your favourites.</p></article>
+      <article class="card"><span class="num">2</span><h3>Choose size</h3><p>A single stem, a small bunch, or a full bouquet. Tell us the occasion.</p></article>
+      <article class="card"><span class="num">3</span><h3>Add a note</h3><p>Share the message you want with it, and we will talk through the details on DM.</p></article>
+    </div>
+    <div class="builder">
+      <h3>Build your bouquet idea</h3>
+      <label>Colour
+        <select id="bColour"><option>Lavender</option><option>Purple</option><option>Pink</option><option>White</option><option>Mixed</option></select>
+      </label>
+      <label>Size
+        <select id="bSize"><option>Single stem</option><option selected>Small bunch</option><option>Full bouquet</option></select>
+      </label>
+      <label>Occasion
+        <select id="bOccasion"><option>Birthday</option><option>Anniversary</option><option>Just because</option><option>Thank you</option><option>Other</option></select>
+      </label>
+      <div class="builder-out">
+        <p id="builderText"></p>
+        <button class="btn btn-ghost" id="copyBtn" type="button">Copy message</button>
+        <a class="btn" href="https://www.instagram.com/knotbyher" target="_blank" rel="noopener">Send on Instagram</a>
+      </div>
+      <p class="note" id="copyNote" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <!-- HOW -->
+  <section id="order" class="section alt">
+    <p class="eyebrow">How to order</p>
+    <h2>Three simple steps</h2>
+    <ol class="steps">
+      <li><strong>DM @knotbyher</strong><span>Message on Instagram with the bouquet or colours you like.</span></li>
+      <li><strong>Confirm details</strong><span>Size, colours, occasion and delivery details are confirmed in chat.</span></li>
+      <li><strong>Made by hand for you</strong><span>Your flowers are crocheted to order — a little handmade magic, on its way.</span></li>
+    </ol>
+    <a class="btn" href="https://www.instagram.com/knotbyher" target="_blank" rel="noopener">Start on Instagram DM</a>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="section">
+    <p class="eyebrow">FAQ</p>
+    <h2>Questions</h2>
+    <div class="faq" id="faqList"></div>
+  </section>
+
+  <section class="closing">
+    <p class="eyebrow">KnotByHer</p>
+    <h2>Flowers that stay,<br>for feelings that do too.</h2>
+    <a class="btn btn-light" href="https://www.instagram.com/knotbyher" target="_blank" rel="noopener">DM @knotbyher to order</a>
+  </section>
+</main>
+
+<footer>
+  <span>✿ KnotByHer — little handmade magic</span>
+  <a href="https://www.instagram.com/knotbyher" target="_blank" rel="noopener">Instagram · @knotbyher</a>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
