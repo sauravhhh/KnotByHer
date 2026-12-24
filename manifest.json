@@ -1,1 +1,17 @@
-{"background_color":"#fbf9ff","description":"Handmade crochet flowers — little handmade magic.","display":"standalone","icons":[{"purpose":"any","sizes":"any","src":"icon.svg","type":"image/svg+xml"}],"name":"KnotByHer","short_name":"KnotByHer","start_url":".","theme_color":"#7c5cbf"}
+{
+  "background_color": "#f7f1e5",
+  "description": "Handmade crochet flowers \u2014 little handmade magic.",
+  "display": "standalone",
+  "icons": [
+    {
+      "purpose": "any",
+      "sizes": "any",
+      "src": "icon.svg",
+      "type": "image/svg+xml"
+    }
+  ],
+  "name": "KnotByHer",
+  "short_name": "KnotByHer",
+  "start_url": ".",
+  "theme_color": "#173f35"
+}
